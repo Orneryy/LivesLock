@@ -1,0 +1,98 @@
+# LivesLock configuration
+# Uses MiniMessage formatting in most text entries.
+
+gameplay:
+  enabled: true
+  max-deaths: 3
+  warning-threshold: 1
+  spectator-delay-ticks: 2
+  announce-final-death: true
+  lock-players-in-spectator: true
+  restored-game-mode: SURVIVAL
+  bypass-permission: lifelock.bypass
+  admin-permission: lifelock.admin
+
+revival:
+  duration-ticks: 160
+  desolation-radius: 10
+  desolation-strength: 7
+  desolation-max-blocks: 9000
+  altar-guidance-enabled: true
+  test-mode-enabled: true
+  relic-drops-enabled: true
+  allowed-worlds: []
+  blocked-worlds: []
+
+language:
+  default-language: en_us
+  available-languages:
+    - en_us
+    - pt_br
+
+storage:
+  file-name: player-data.yml
+  auto-save: true
+
+effects:
+  titles:
+    enabled: true
+    warning-title: "<gradient:#f9a8d4:#fdba74>Fragile Thread</gradient>"
+    warning-subtitle: "<gray><white>{remaining}</white> lives still remain. Hold fast.</gray>"
+    last-life-title: "<gradient:#fb7185:#ef4444>Last Life</gradient>"
+    last-life-subtitle: "<gray>One life remains. Guard it well.</gray>"
+    locked-title: "<gradient:#fda4af:#f9a8d4>Soul Unmoored</gradient>"
+    locked-subtitle: "<gray>Your final life slipped into the hush.</gray>"
+    restored-title: "<gradient:#a7f3d0:#bae6fd>Life Returned</gradient>"
+    restored-subtitle: "<gray>The altar has called your soul back to the living.</gray>"
+    global-eliminated-title: "<gradient:#fda4af:#fecdd3>{player} Was Eliminated</gradient>"
+    global-eliminated-subtitle: "<gray>Their final life has gone still.</gray>"
+    global-revived-title: "<gradient:#a7f3d0:#c4b5fd>{player} Was Revived</gradient>"
+    global-revived-subtitle: "<gray>The altar restored a life once lost.</gray>"
+  sounds:
+    enabled: true
+    warning-sound: "BLOCK_NOTE_BLOCK_PLING"
+    last-life-sound: "BLOCK_RESPAWN_ANCHOR_DEPLETE"
+    locked-sound: "UI_TOAST_CHALLENGE_COMPLETE"
+    restored-sound: "ENTITY_PLAYER_LEVELUP"
+    volume: 1.0
+    pitch: 1.0
+    global-death-enabled: true
+    global-death-sound: "ENTITY_WITHER_SPAWN"
+    global-death-volume: 0.9
+    global-death-pitch: 1.0
+  particles:
+    enabled: true
+    warning-particle: "TOTEM_OF_UNDYING"
+    locked-particle: "SOUL_FIRE_FLAME"
+    restored-particle: "HAPPY_VILLAGER"
+    count: 30
+
+gui:
+  enabled: true
+  animated: true
+  refresh-ticks: 6
+  title: "<gradient:#f9a8d4:#93c5fd>LivesLock Console</gradient>"
+  accent-color: "#f9a8d4"
+
+messages:
+  prefix: "<gray>[</gray><gradient:#f9a8d4:#93c5fd>LivesLock</gradient><gray>]</gray> "
+  player-only: "<red>Only players can use this command.</red>"
+  no-permission: "<red>You do not have permission for that.</red>"
+  usage: "<gray>Use:</gray> <aqua>/lifelock gui</aqua><gray>,</gray> <aqua>status</aqua><gray>,</gray> <aqua>language</aqua><gray>,</gray> <aqua>reload</aqua><gray>,</gray> <aqua>reset</aqua><gray>,</gray> <aqua>set</aqua><gray>,</gray> <aqua>add</aqua><gray>,</gray> <aqua>godmode</aqua><gray>,</gray> <aqua>toggle</aqua><gray>,</gray> <aqua>giverevive</aqua><gray>,</gray> <aqua>altarcore</aqua><gray>,</gray> <aqua>buildaltar</aqua><gray>,</gray> <aqua>testrevive</aqua><gray>,</gray> <aqua>guide</aqua><gray>,</gray> <aqua>preview</aqua><gray>,</gray> <aqua>restorealtar</aqua><gray>,</gray> <aqua>memorial</aqua>"
+  life-lost: "<gray><gradient:#fda4af:#fdba74>Your life frays at the edges.</gradient> <white>{remaining}</white> lives remain.</gray>"
+  final-death: "<gray><white>{player}</white> has been wrapped in hush. Spectator mode took hold.</gray>"
+  death-broadcast: "<gray><white>{player}</white> fell. <gradient:#c4b5fd:#93c5fd>{remaining}</gradient> lives remain.</gray>"
+  locked-reminder: "<gray>Your lives are spent. Spectator mode holds you here.</gray>"
+  status-self: "<gray><gradient:#f9a8d4:#93c5fd>Life Report</gradient> <gray>| Status:</gray> <white>{status}</white> <gray>| Deaths:</gray> <#fbcfe8>{deaths}</#fbcfe8><gray>/</gray><#fbcfe8>{max_deaths}</#fbcfe8> <gray>| Lives:</gray> <#bfdbfe>{remaining}</#bfdbfe>"
+  status-other: "<gray><white>{player}</white> <gray>| Status:</gray> <white>{status}</white> <gray>| Deaths:</gray> <#fbcfe8>{deaths}</#fbcfe8><gray>/</gray><#fbcfe8>{max_deaths}</#fbcfe8> <gray>| Lives:</gray> <#bfdbfe>{remaining}</#bfdbfe>"
+  spectator-chat-format: "<gray>[</gray><gradient:#c4b5fd:#93c5fd>Spirit</gradient><gray>]</gray> <white>{player}</white><gray>:</gray> <gray><italic>{message}</italic></gray>"
+  reloaded: "<gradient:#a7f3d0:#93c5fd>LivesLock configuration reloaded.</gradient>"
+  player-reset: "<gradient:#a7f3d0:#93c5fd>{player} has been reset to a clean slate.</gradient>"
+  player-set: "<gradient:#a7f3d0:#93c5fd>{player} now carries <#fbcfe8>{deaths}</#fbcfe8> recorded deaths.</gradient>"
+  player-lives: "<gradient:#a7f3d0:#93c5fd>{player} now has <#bfdbfe>{remaining}</#bfdbfe> remaining lives.</gradient>"
+  godmode-enabled: "<gradient:#bae6fd:#c4b5fd>{player} now walks beneath godmode.</gradient>"
+  godmode-disabled: "<gray>{player} has returned to mortal rules.</gray>"
+  plugin-enabled: "<gradient:#a7f3d0:#bae6fd>LivesLock has been enabled.</gradient>"
+  plugin-disabled: "<gradient:#fde68a:#f9a8d4>LivesLock has been disabled.</gradient>"
+  gui-saved: "<gradient:#a7f3d0:#93c5fd>Setting updated and saved.</gradient>"
+  gui-reloaded: "<gradient:#a7f3d0:#93c5fd>GUI reloaded values from disk.</gradient>"

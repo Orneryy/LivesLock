@@ -1,0 +1,109 @@
+status:
+  active: "Active"
+  last_life: "Last Life"
+  eliminated: "Eliminated"
+  godmode: "Godmode"
+  disabled: "Disabled"
+
+messages:
+  plugin-disabled: "<gradient:#fde68a:#f9a8d4>The rite is dormant. LivesLock is disabled.</gradient>"
+  language-set-self: "<gray>Your language is now <white>{language}</white>.</gray>"
+  life-lost: "<gray><gradient:#fda4af:#fdba74>One life slipped away.</gradient> <white>{remaining}</white> remain.</gray>"
+  final-death: "<gray><white>{player}</white> fell for the last time. Spectator mode now claims them.</gray>"
+  death-broadcast: "<gray><white>{player}</white> died. <white>{remaining}</white> lives remain.</gray>"
+  locked-reminder: "<gray>Your lives are spent. You remain only as a watcher.</gray>"
+  status-self: "<gray><gradient:#f9a8d4:#93c5fd>Life Report</gradient> <gray>| Status:</gray> <white>{status}</white> <gray>| Deaths:</gray> <#fbcfe8>{deaths}</#fbcfe8><gray>/</gray><#fbcfe8>{max_deaths}</#fbcfe8> <gray>| Lives:</gray> <#bfdbfe>{remaining}</#bfdbfe>"
+  status-other: "<gray><white>{player}</white> <gray>| Status:</gray> <white>{status}</white> <gray>| Deaths:</gray> <#fbcfe8>{deaths}</#fbcfe8><gray>/</gray><#fbcfe8>{max_deaths}</#fbcfe8> <gray>| Lives:</gray> <#bfdbfe>{remaining}</#bfdbfe>"
+  spectator-chat-format: "<gray>[</gray><gradient:#c4b5fd:#93c5fd>Echo</gradient><gray>]</gray> <white>{player}</white><gray>:</gray> <gray><italic>{message}</italic></gray>"
+  revive-broadcast: "<gray><white>{player}</white> returned with <green>1</green> life.</gray>"
+
+titles:
+  warning:
+    title: "<gradient:#f9a8d4:#fdba74>Life Fractured</gradient>"
+    subtitle: "<gray><white>{remaining}</white> lives remain. Hold yourself together.</gray>"
+  last-life:
+    title: "<gradient:#fb7185:#ef4444>Last Life</gradient>"
+    subtitle: "<gray>Only one life remains. Guard it well.</gray>"
+  locked:
+    title: "<gradient:#fda4af:#f9a8d4>Soul Severed</gradient>"
+    subtitle: "<gray>Your last life is gone. The grave keeps you watching.</gray>"
+  restored:
+    title: "<gradient:#a7f3d0:#bae6fd>Life Returned</gradient>"
+    subtitle: "<gray>The altar called your soul back to the living.</gray>"
+  global-eliminated:
+    title: "<gradient:#fda4af:#fecdd3>{player} Was Eliminated</gradient>"
+    subtitle: "<gray>Their final life has been claimed.</gray>"
+  global-revived:
+    title: "<gradient:#a7f3d0:#c4b5fd>{player} Was Revived</gradient>"
+    subtitle: "<gray>The altar restored a life once lost.</gray>"
+
+ritual:
+  guidance-disabled: "<yellow>Altar guidance is disabled.</yellow>"
+  no-altar-nearby: "<yellow>No altar pieces are close enough to inspect.</yellow>"
+  no-layout: "<yellow>That block does not reveal a clear altar layout.</yellow>"
+  altar-complete: "<gradient:#a7f3d0:#93c5fd>The Mourning Altar stands complete.</gradient>"
+  missing-pieces: "<yellow>Missing altar pieces:</yellow> <white>{blocks}</white>"
+  world-disabled: "<red>Rituals are disabled in this world.</red>"
+  target-not-eliminated: "<red>That player is not eliminated.</red>"
+  incomplete-altar: "<red>The Mourning Altar is incomplete.</red>"
+  already-active: "<yellow>A ritual is already active on this altar.</yellow>"
+  need-star: "<red>You must hold a Revive Star to begin the ritual.</red>"
+  test-disabled: "<yellow>Ritual test mode is disabled.</yellow>"
+  start: "<gray>The rite begins for <white>{player}</white>. Hold the altar steady.</gray>"
+  test-start: "<gray>Running a ritual test for <white>{player}</white>...</gray>"
+  collapsed: "<red>The ritual collapsed before completion.</red>"
+  test-complete: "<gray>Ritual test completed for <white>{player}</white>. The scar remains until an admin restores it.</gray>"
+  restored-player: "<gray>You were returned by a <gradient:#fde68a:#f59e0b>Revive Star</gradient>.</gray>"
+  no-targets: "<yellow>No eliminated players are waiting for revival.</yellow>"
+
+altar:
+  no-anchor: "<red>Look at solid ground where the altar should rise.</red>"
+  world-disabled: "<red>Altars cannot be raised in this world.</red>"
+  invalid-space: "<red>The altar cannot rise there:</red> <white>{details}</white>"
+  confirm: "<gray>The <gradient:#c4b5fd:#f9a8d4>Mourning Core</gradient> is ready. Type <white>confirm</white> or <white>cancel</white> in chat.</gray>"
+  cancelled: "<gray>The core goes quiet. Placement cancelled.</gray>"
+  awaiting-confirmation: "<gray>Type <white>confirm</white> to raise the altar or <white>cancel</white> to stop.</gray>"
+  need-core: "<red>You no longer carry a Mourning Core.</red>"
+  placed: "<gray>The Mourning Altar rises from the core.</gray>"
+  placed-force: "<gray>The Mourning Altar was forced into place.</gray>"
+
+gui:
+  common:
+    previous: "<aqua>Previous</aqua>"
+    previous-lore:
+      - "<gray>Move to the previous page.</gray>"
+    next: "<aqua>Next</aqua>"
+    next-lore:
+      - "<gray>Move to the next page.</gray>"
+    cancel: "<red>Cancel</red>"
+  revive:
+    title: "<gradient:#c4b5fd:#93c5fd>Revive Chamber</gradient>"
+    star-name: "<gradient:#c4b5fd:#f9a8d4>Revive Star</gradient>"
+    star-lore:
+      - "<gray>Select one eliminated soul to begin</gray>"
+      - "<gray>the rite at a complete Mourning Altar.</gray>"
+      - ""
+      - "<gray>The altar must already stand ready.</gray>"
+      - "<gray>Admins can also test the full sequence here.</gray>"
+    cancel-lore:
+      - "<gray>Close the revive chamber.</gray>"
+    test-name: "<gradient:#bae6fd:#ddd6fe>Test Ritual</gradient>"
+    test-lore:
+      - "<gray>Run a self-targeted ritual test.</gray>"
+      - "<gray>Does not consume the Revive Star.</gray>"
+    inspect-name: "<gradient:#ddd6fe:#f9a8d4>Inspect Altar</gradient>"
+    inspect-lore:
+      - "<gray>Highlight the altar and missing sections.</gray>"
+    empty-name: "<gradient:#fda4af:#ddd6fe>No Eliminated Players</gradient>"
+    empty-lore:
+      - "<gray>No souls are waiting for revival.</gray>"
+      - "<gray>Admins can still run a ritual test here.</gray>"
+    target-lore:
+      - "<gray>Status:</gray> <red>{status}</red>"
+      - "<gray>Deaths:</gray> <yellow>{deaths}</yellow>"
+      - "<gray>Lives left:</gray> <red>{remaining}</red>"
+      - ""
+      - "<gray>Click to begin the ritual.</gray>"
+    frame-name: "<gradient:#f9a8d4:#93c5fd>Revive Chamber</gradient>"
+    frame-lore:
+      - "<gray>Ancient pastel ritual interface</gray>"

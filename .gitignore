@@ -1,0 +1,22 @@
+# Build output
+target/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local planning / workspace-only notes
+docs/superpowers/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Runtime data generated outside source control
+player-data.yml

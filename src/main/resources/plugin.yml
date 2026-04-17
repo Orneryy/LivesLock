@@ -1,0 +1,21 @@
+name: LivesLock
+version: 1.7.1
+main: io.github.liveslock.LifeLockPlugin
+api-version: '1.21'
+author: LivesLock Contributors
+description: Configurable Paper plugin that limits lives, drives spectator elimination, and supports ritual revivals.
+softdepend: [PlaceholderAPI]
+
+commands:
+  lifelock:
+    description: Main command for LivesLock.
+    usage: /lifelock [gui|status|language|reload|reset|set|add|godmode|toggle|giverevive|altarcore|buildaltar|testrevive|guide|preview|restorealtar|memorial]
+    aliases: [liveslock, llock]
+
+permissions:
+  lifelock.admin:
+    description: Access to admin commands and the in-game config GUI.
+    default: op
+  lifelock.bypass:
+    description: Bypasses death tracking and spectator locking.
+    default: false

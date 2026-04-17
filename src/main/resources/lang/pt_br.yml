@@ -1,0 +1,109 @@
+status:
+  active: "Ativo"
+  last_life: "Última Vida"
+  eliminated: "Eliminado"
+  godmode: "Modo Deus"
+  disabled: "Desligado"
+
+messages:
+  plugin-disabled: "<gradient:#fde68a:#f9a8d4>O rito está adormecido. O LivesLock está desligado.</gradient>"
+  language-set-self: "<gray>Seu idioma agora é <white>{language}</white>.</gray>"
+  life-lost: "<gray><gradient:#fda4af:#fdba74>Uma vida se desfez.</gradient> Restam <white>{remaining}</white>.</gray>"
+  final-death: "<gray><white>{player}</white> caiu pela última vez. Agora só pode observar como espectador.</gray>"
+  death-broadcast: "<gray><white>{player}</white> morreu. <white>{remaining}</white> vidas restantes.</gray>"
+  locked-reminder: "<gray>Suas vidas acabaram. Agora você só observa.</gray>"
+  status-self: "<gray><gradient:#f9a8d4:#93c5fd>Relatório de Vida</gradient> <gray>| Status:</gray> <white>{status}</white> <gray>| Mortes:</gray> <#fbcfe8>{deaths}</#fbcfe8><gray>/</gray><#fbcfe8>{max_deaths}</#fbcfe8> <gray>| Vidas:</gray> <#bfdbfe>{remaining}</#bfdbfe>"
+  status-other: "<gray><white>{player}</white> <gray>| Status:</gray> <white>{status}</white> <gray>| Mortes:</gray> <#fbcfe8>{deaths}</#fbcfe8><gray>/</gray><#fbcfe8>{max_deaths}</#fbcfe8> <gray>| Vidas:</gray> <#bfdbfe>{remaining}</#bfdbfe>"
+  spectator-chat-format: "<gray>[</gray><gradient:#c4b5fd:#93c5fd>Eco</gradient><gray>]</gray> <white>{player}</white><gray>:</gray> <gray><italic>{message}</italic></gray>"
+  revive-broadcast: "<gray><white>{player}</white> voltou com <green>1</green> vida.</gray>"
+
+titles:
+  warning:
+    title: "<gradient:#f9a8d4:#fdba74>Vida Fraturada</gradient>"
+    subtitle: "<gray>Ainda restam <white>{remaining}</white> vidas. Segure firme.</gray>"
+  last-life:
+    title: "<gradient:#fb7185:#ef4444>Última Vida</gradient>"
+    subtitle: "<gray>Só resta uma vida. Proteja-a bem.</gray>"
+  locked:
+    title: "<gradient:#fda4af:#f9a8d4>Alma Rompida</gradient>"
+    subtitle: "<gray>Sua última vida se foi. A sepultura agora só deixa você assistir.</gray>"
+  restored:
+    title: "<gradient:#a7f3d0:#bae6fd>Vida Restaurada</gradient>"
+    subtitle: "<gray>O altar chamou sua alma de volta aos vivos.</gray>"
+  global-eliminated:
+    title: "<gradient:#fda4af:#fecdd3>{player} Foi Eliminado</gradient>"
+    subtitle: "<gray>A última vida dele foi reclamada.</gray>"
+  global-revived:
+    title: "<gradient:#a7f3d0:#c4b5fd>{player} Foi Revivido</gradient>"
+    subtitle: "<gray>O altar devolveu uma vida que já tinha se perdido.</gray>"
+
+ritual:
+  guidance-disabled: "<yellow>O guia do altar está desativado.</yellow>"
+  no-altar-nearby: "<yellow>Não há partes de altar perto o bastante para inspecionar.</yellow>"
+  no-layout: "<yellow>Esse bloco não revela um desenho claro do altar.</yellow>"
+  altar-complete: "<gradient:#a7f3d0:#93c5fd>O Altar de Luto está completo.</gradient>"
+  missing-pieces: "<yellow>Peças faltando no altar:</yellow> <white>{blocks}</white>"
+  world-disabled: "<red>Os rituais estão desativados neste mundo.</red>"
+  target-not-eliminated: "<red>Esse jogador não está eliminado.</red>"
+  incomplete-altar: "<red>O Altar de Luto está incompleto.</red>"
+  already-active: "<yellow>Já existe um ritual ativo neste altar.</yellow>"
+  need-star: "<red>Você precisa segurar uma Revive Star para começar o ritual.</red>"
+  test-disabled: "<yellow>O modo de teste do ritual está desativado.</yellow>"
+  start: "<gray>O rito começa para <white>{player}</white>. Mantenha o altar estável.</gray>"
+  test-start: "<gray>Executando um teste ritual para <white>{player}</white>...</gray>"
+  collapsed: "<red>O ritual colapsou antes de terminar.</red>"
+  test-complete: "<gray>Teste ritual concluído para <white>{player}</white>. A cicatriz ficará no mundo até um admin restaurá-la.</gray>"
+  restored-player: "<gray>Você foi trazido de volta por uma <gradient:#fde68a:#f59e0b>Revive Star</gradient>.</gray>"
+  no-targets: "<yellow>Não há jogadores eliminados aguardando reviver.</yellow>"
+
+altar:
+  no-anchor: "<red>Olhe para um chão sólido onde o altar deve surgir.</red>"
+  world-disabled: "<red>Não é possível erguer altares neste mundo.</red>"
+  invalid-space: "<red>O altar não pode surgir aí:</red> <white>{details}</white>"
+  confirm: "<gray>O <gradient:#c4b5fd:#f9a8d4>Núcleo de Luto</gradient> está pronto. Digite <white>confirm</white> ou <white>cancel</white> no chat.</gray>"
+  cancelled: "<gray>O núcleo silencia. Posicionamento cancelado.</gray>"
+  awaiting-confirmation: "<gray>Digite <white>confirm</white> para erguer o altar ou <white>cancel</white> para desistir.</gray>"
+  need-core: "<red>Você não está mais com um Núcleo de Luto.</red>"
+  placed: "<gray>O Altar de Luto se ergue a partir do núcleo.</gray>"
+  placed-force: "<gray>O Altar de Luto foi erguido à força.</gray>"
+
+gui:
+  common:
+    previous: "<aqua>Anterior</aqua>"
+    previous-lore:
+      - "<gray>Volta para a página anterior.</gray>"
+    next: "<aqua>Próxima</aqua>"
+    next-lore:
+      - "<gray>Avança para a próxima página.</gray>"
+    cancel: "<red>Cancelar</red>"
+  revive:
+    title: "<gradient:#c4b5fd:#93c5fd>Câmara de Reviver</gradient>"
+    star-name: "<gradient:#c4b5fd:#f9a8d4>Revive Star</gradient>"
+    star-lore:
+      - "<gray>Escolha uma alma eliminada para iniciar</gray>"
+      - "<gray>o rito em um Altar de Luto completo.</gray>"
+      - ""
+      - "<gray>O altar já precisa estar pronto.</gray>"
+      - "<gray>Admins também podem testar a sequência completa aqui.</gray>"
+    cancel-lore:
+      - "<gray>Fecha a câmara de reviver.</gray>"
+    test-name: "<gradient:#bae6fd:#ddd6fe>Testar Ritual</gradient>"
+    test-lore:
+      - "<gray>Executa um teste ritual em você.</gray>"
+      - "<gray>Não consome a Revive Star.</gray>"
+    inspect-name: "<gradient:#ddd6fe:#f9a8d4>Inspecionar Altar</gradient>"
+    inspect-lore:
+      - "<gray>Destaca o altar e o que está faltando.</gray>"
+    empty-name: "<gradient:#fda4af:#ddd6fe>Ninguém Eliminado</gradient>"
+    empty-lore:
+      - "<gray>Nenhuma alma aguarda reviver.</gray>"
+      - "<gray>Admins ainda podem rodar um teste ritual aqui.</gray>"
+    target-lore:
+      - "<gray>Status:</gray> <red>{status}</red>"
+      - "<gray>Mortes:</gray> <yellow>{deaths}</yellow>"
+      - "<gray>Vidas restantes:</gray> <red>{remaining}</red>"
+      - ""
+      - "<gray>Clique para iniciar o ritual.</gray>"
+    frame-name: "<gradient:#f9a8d4:#93c5fd>Câmara de Reviver</gradient>"
+    frame-lore:
+      - "<gray>Interface ritual pastel ancestral</gray>"
